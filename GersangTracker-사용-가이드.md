@@ -27,7 +27,7 @@ GersangTracker.exe 실행
 
 처음 실행하면 빈 몬스터 목록 화면이 표시됩니다. 왼쪽 사이드바에서 몬스터를 추가할 수 있습니다.
 
-<img width="983" height="687" alt="몬스터등록" src="https://github.com/user-attachments/assets/82a84035-f4e1-4283-941b-f9af6aadea50" />
+<img width="1000" height="700" alt="몬스터등록" src="https://github.com/user-attachments/assets/b67c6d95-9687-4b47-abf8-950136d3bef2" />
 
 
 왼쪽 사이드바 입력창에 몬스터 이름 입력
@@ -40,9 +40,10 @@ GersangTracker.exe 실행
 <hr/>
 
 ###  드랍 아이템 등록
-<img width="201" height="167" alt="아이템추가버튼" src="https://github.com/user-attachments/assets/a947f7be-6dba-4a9f-a616-4debd1001d37" />
+
+<img width="219" height="184" alt="아이템추가버튼" src="https://github.com/user-attachments/assets/a7e3953f-4132-4dd4-9de6-20b38dd1df3c" />
 <br/>
-<img width="361" height="397" alt="아이템등록모달" src="https://github.com/user-attachments/assets/c2019a44-d0f5-4734-bb9b-497132410030" />
+<img width="400" height="440" alt="아이템등록모달" src="https://github.com/user-attachments/assets/c6c8942d-900f-4905-928b-651b0b8bc8c2" />
 
 사냥 시작 전 반드시 드랍 아이템을 등록해야 합니다.
 
@@ -65,7 +66,7 @@ GersangTracker.exe 실행
 
 ### 사냥 시작
 
-<img width="474" height="532" alt="사냥화면" src="https://github.com/user-attachments/assets/dfdf9b2a-8fc3-4944-b831-5deda0919d87" />
+<img width="500" height="560" alt="사냥화면" src="https://github.com/user-attachments/assets/701a5f1b-1ce3-46c3-9e22-b2826b633920" />
 
 <br/>
 
@@ -87,7 +88,7 @@ GersangTracker.exe 실행
 
 ### 사냥 종료 및 수익 계산
 
-<img width="488" height="589" alt="결과화면" src="https://github.com/user-attachments/assets/2549914d-0663-42a3-aabc-45369daf6cd9" />
+<img width="500" height="600" alt="결과화면" src="https://github.com/user-attachments/assets/0bc87d33-a13e-46b1-8c00-cd713d73c1f6" />
 
 ⚔ 사냥 종료 버튼 클릭
 가격 입력 창에서 아이템별 단가 입력
@@ -99,7 +100,7 @@ GersangTracker.exe 실행
 
 계산하기 버튼 클릭
 
-<img width="546" height="627" alt="결과화면이라고" src="https://github.com/user-attachments/assets/5ed66240-5747-4179-b5ef-d828645b25f3" />
+<img width="560" height="660" alt="결과화면" src="https://github.com/user-attachments/assets/8722864d-9326-44d0-baff-a7b7eb535810" />
 
 
 결과 화면에서 확인할 수 있는 정보:
@@ -112,9 +113,11 @@ GersangTracker.exe 실행
 <hr/>
 
 ### 세션 목록 확인
-<img width="207" height="168" alt="세선클릭버튼" src="https://github.com/user-attachments/assets/59c5c66b-0886-4762-8d77-48cd714f1d7c" />
+
+<img width="219" height="184" alt="세선클릭버튼" src="https://github.com/user-attachments/assets/ed2aeb9e-c88f-40e2-ab41-9c49ac78e77a" />
 <br/>
-<img width="613" height="531" alt="세션이미지" src="https://github.com/user-attachments/assets/dafb1542-07e7-4f54-a8e6-260d9ae4a182" />
+<img width="620" height="540" alt="세션이미지" src="https://github.com/user-attachments/assets/c178e6e4-1006-4a53-a7ae-a379fb78a198" />
+
 
 몬스터 카드의 📋 세션 버튼을 클릭하면 해당 몬스터의 사냥 기록을 확인할 수 있습니다.
 
@@ -126,13 +129,15 @@ GersangTracker.exe 실행
 
 ### 엑셀 내보내기
 
-<img width="546" height="627" alt="결과화면이라고" src="https://github.com/user-attachments/assets/c0226d13-b584-4c54-8696-a24bdfc172c8" />
+
+<img width="560" height="660" alt="결과화면2" src="https://github.com/user-attachments/assets/c0bf8b0e-6e05-47cc-88ab-ee7e7b088326" />
 
 결과 화면 하단의 엑셀 내보내기 버튼을 클릭하면 사냥 결과를 엑셀 파일로 저장할 수 있습니다.
 
 **엑셀 파일 구성** <br/>
-
-<img width="519" height="270" alt="엑셀결과" src="https://github.com/user-attachments/assets/39f8ed42-d158-4dab-9f39-34c3f146e201" />
+<img width="458" height="223" alt="엑셀결과" src="https://github.com/user-attachments/assets/d4c360bb-b193-4728-95df-fd468aa0d541" /> <br/>
+<img width="527" height="42" alt="엑셀결과2" src="https://github.com/user-attachments/assets/a7f4712e-7d1a-4128-8a52-ed8f8d9d4d1a" /> <br/>
+<img width="457" height="43" alt="엑셀결과3" src="https://github.com/user-attachments/assets/f4da69ba-f2e1-40b5-aef6-40f241234554" /> <br/>
 
 시트1 - 요약: 날짜, 몬스터명, 사냥 시간, 총 수익, 시간당 수익, 아이템별 합산 <br/>
 시트2 - 드랍 로그: 드랍 시간, 아이템명, 수량, 단가, 합계 <br/>
