@@ -3,11 +3,10 @@
 ### 목차
 1. 설치 방법
 2. 몬스터 등록
-3. 드랍 아이템 등록
-4. 사냥 시작
-5. 사냥 종료 및 수익 계산
-6. 세션 목록 확인
-7. 엑셀 내보내기
+3. 사냥 시작
+4. 사냥 종료 및 수익 계산
+5. 세션 목록 확인
+6. 엑셀 내보내기
 8. 자주 묻는 질문
 
 <hr/>
@@ -27,7 +26,7 @@ GersangTracker.exe 실행
 
 처음 실행하면 빈 몬스터 목록 화면이 표시됩니다. 왼쪽 사이드바에서 몬스터를 추가할 수 있습니다.
 
-<img width="1000" height="700" alt="몬스터등록" src="https://github.com/user-attachments/assets/b67c6d95-9687-4b47-abf8-950136d3bef2" />
+<img width="1000" height="700" alt="몬스터등록" src="https://github.com/user-attachments/assets/c1207b0f-5a06-4433-b4c5-bc5905ece7c2" />
 
 
 왼쪽 사이드바 입력창에 몬스터 이름 입력
@@ -39,50 +38,22 @@ GersangTracker.exe 실행
 
 <hr/>
 
-###  드랍 아이템 등록
-
-<img width="219" height="184" alt="아이템추가버튼" src="https://github.com/user-attachments/assets/a7e3953f-4132-4dd4-9de6-20b38dd1df3c" />
-<br/>
-<img width="400" height="440" alt="아이템등록모달" src="https://github.com/user-attachments/assets/c6c8942d-900f-4905-928b-651b0b8bc8c2" />
-
-사냥 시작 전 반드시 드랍 아이템을 등록해야 합니다.
-
-몬스터 카드의 📦 아이템 버튼 클릭
-입력창에 아이템명 입력 후 + 추가
-등록된 아이템 목록 확인
-
-⚠️ 아이템을 등록하지 않으면 사냥을 시작할 수 없습니다.
-
-아이템명 입력 규칙:
-
-한글로만 입력 (띄어쓰기, 특수문자 자동 제거)
-예: 흉수의혼, 거월부, 낡은육합표창
-대괄호나 띄어쓰기가 있는 아이템은 한글만 붙여서 입력
-
-예: [훈련병] 주술비법 → 훈련병주술비법
-
-<hr/>
-
-
 ### 사냥 시작
 
-<img width="500" height="560" alt="사냥화면" src="https://github.com/user-attachments/assets/701a5f1b-1ce3-46c3-9e22-b2826b633920" />
+<img width="500" height="560" alt="사냥화면" src="https://github.com/user-attachments/assets/cec1413e-7f73-4614-aa47-3c65f78a9e4d" />
 
 <br/>
 
 거상 게임 실행 후 사냥 위치로 이동
 몬스터 카드의 ⚔ 사냥 시작 버튼 클릭
-사냥 창이 열리며 OCR 감지 시작
+사냥 창이 열리며 감지 시작
 
 사냥 창에서 확인할 수 있는 정보:
 
 경과 시간: 사냥 시작 후 경과된 시간
 드랍 로그: 실시간으로 감지된 아이템 드랍 기록
 아이템 합산: 아이템별 총 드랍 수량
-상태 로그: OCR 인식 결과 및 매칭 상태
-
-
-💡 상태 로그에서 [매칭], [폐기], [드랍확정] 메시지로 OCR 동작을 확인할 수 있습니다.
+상태 로그: 상태동작을 확인할 수 있습니다.
 
 <hr/>
 
@@ -114,7 +85,8 @@ GersangTracker.exe 실행
 
 ### 세션 목록 확인
 
-<img width="219" height="184" alt="세선클릭버튼" src="https://github.com/user-attachments/assets/ed2aeb9e-c88f-40e2-ab41-9c49ac78e77a" />
+<img width="212" height="177" alt="세션클릭버튼" src="https://github.com/user-attachments/assets/c4ceb718-2e4c-435a-937a-a1d95991d3d2" />
+
 <br/>
 <img width="620" height="540" alt="세션이미지" src="https://github.com/user-attachments/assets/c178e6e4-1006-4a53-a7ae-a379fb78a198" />
 
@@ -148,19 +120,14 @@ GersangTracker.exe 실행
 ### 자주 묻는 질문
 
 **Q. 아이템이 인식되지 않아요.**<br/><br/>
-OCR 인식률은 무료 툴을 사용하기 때문에 화면 상태에 따라 달라질 수 있습니다.
-<br/><br/>
-거상 게임 창이 정상적으로 실행 중인지 확인
-드랍 아이템 관리에서 아이템명이 올바르게 등록되어 있는지 확인
-C:\temp\ocr_log_날짜.txt 파일에서 OCR 인식 결과 확인 가능
-<br/><br/>
-**Q. 아이템이 중복으로 카운트돼요.**<br/><br/>
-같은 아이템이 짧은 시간 안에 여러 번 감지되는 경우입니다. 현재 버전에서는 OCR이 같은 줄을 반복 인식하지 않도록 처리되어 있습니다. 그래도 발생하면 가격 입력 창에서 수량을 직접 수정해주세요.
-<br/><br/>
-**Q. kor.traineddata 파일은 어디서 받나요?**<br/><br/>
-⚠️ kor.traineddata 파일이 없으면 OCR이 동작하지 않습니다.
-다운로드 링크: https://github.com/tesseract-ocr/tessdata/raw/main/kor.traineddata
-다운로드 후 Assets/tessdata/ 폴더에 넣으면 됩니다.
+등록되어 있는 아이템이 아닐 수 있으니 문의해 주시면 추가하도록 하겠습니다.
+
 <br/><br/>
 **Q. DB 파일은 어디에 저장되나요?**<br/><br/>
 C:\Users\사용자명\AppData\Roaming\GersangTracker\GersangTracker.db 경로에 저장됩니다.
+
+<br/><br/>
+**Q. 안전한거 맞나요**<br/><br/>
+맹세코 허튼짓은 안해놨습니다.
+앱 쓰면서 발생하는 모든 문제는 개인에게 있고 게임사도 저도 아무 책임을 지지 않습니다.
+
