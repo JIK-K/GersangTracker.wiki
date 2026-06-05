@@ -11,14 +11,11 @@
 
 <hr/>
 
-### 설치 방법
+### 설치 및 실행 방법
 
-[GitHub Releases](https://github.com/JIK-K/GersangTracker/releases) 에서 GersangTracker.zip 다운로드
-원하는 폴더에 압축 해제
+[GitHub Releases](https://github.com/JIK-K/GersangTracker/releases) 에서 GersangTracker_Setup.exe 다운로드 및 실행
 
 GersangTracker.exe 실행
-
-<img width="605" height="176" alt="폴더구조" src="https://github.com/user-attachments/assets/0c99f940-6b4d-429f-b170-9ca27a61d847" />
 
 <hr/>
 
